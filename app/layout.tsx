@@ -1,0 +1,1 @@
+export default function RootLayout({ children }: { children: React.ReactNode }) {\n  return (\n    <html lang=\"en\">\n      <body style={{ fontFamily: 'system-ui, sans-serif' }}>{children}</body>\n    </html>\n  );\n}\n
