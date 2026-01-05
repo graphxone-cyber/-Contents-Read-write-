@@ -1,0 +1,1 @@
+export function priceUploadCents(s: number){return s<=30?500:500+Math.ceil((s-30)/5)*100;}\nexport function priceDownloadCents(s: number, isPremium: boolean){return isPremium?0:2*priceUploadCents(s);}\n
